@@ -1,0 +1,19 @@
+// Clear button function
+function clearText() {
+    document.getElementById("emailText").value = "";
+    document.getElementById("result").innerText = "";
+}
+
+// Check Spam function (Demo version - always Not Spam)
+function checkSpam() {
+    const message = document.getElementById("emailText").value;
+
+    // अगर कुछ नहीं लिखा है
+    if (message.trim() === "") {
+        alert("Please enter email text");
+        return;
+    }
+
+    // हमेशा Not Spam दिखाएगा
+    document.getElementById("result").innerText = "Result: Not Spam";
+}

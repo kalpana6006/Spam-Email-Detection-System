@@ -1,0 +1,29 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Result</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>Spam Email Detection System</header>
+
+
+<section class="about">
+<p>This system uses Machine Learning to detect spam emails.</p>
+</section>
+
+
+<section class="result-box">
+<h2 id="result"></h2>
+</section>
+
+
+<footer>Mini Project | Spam Email Detection</footer>
+
+
+<script>
+document.getElementById('result').innerText = localStorage.getItem('result');
+</script>
+</body>
+</html>
